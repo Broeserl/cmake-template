@@ -30,10 +30,11 @@ set_project_name() {
 }
 
 initialize_vcpkg() {
-  vcpkg/bootstrap-vcpkg.sh
-  vcpkg/vcpkg install --feature-flags=manifests
+  extern/vcpkg/bootstrap-vcpkg.sh
+  extern/vcpkg/vcpkg install --feature-flags=manifests
 }
 
 set_project_name
 delete_existing_git_dir
 initialize_git
+initialize_vcpkg

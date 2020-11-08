@@ -1,7 +1,7 @@
 {
-  "name": "template", // should be lowercase, uppercase will give an error
+  "name": "template",
   "version-string": "0.1.0",
-  "dependencies": [ // add here your dependencies you would normally install with vcpkg install [package name]
+  "dependencies": [
     "gtest"
   ]
 }
