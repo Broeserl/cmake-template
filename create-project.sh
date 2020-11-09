@@ -8,32 +8,33 @@ fi
 
 new_name=$1
 
-# Copy all files to new folder
-create_output_project_folder() {
+# Delete existing .git directory
+delete_existing_git_dir() {
+  rm -rf .git
+}
 
-  mkdir $new_name
-  rsync -av * $new_name --exclude=$new_name
-  cp -r .gitignore $new_name
-  rm $new_name/create-project.sh
-  cd $new_name 
+# Initialize git directory
+initialize_git() {
+  git init
 }
 
 # Set given project name in CMakeLists.txt
 set_project_name() {
 
-  filename=CMakeLists.txt
+  files=CMakeLists.txt vcpkg.json
   placeholder=template
-  
-  sed -i "s/$placeholder/$new_name/" $filename
+
+  for file in $files; do
+    sed -i "s/$placeholder/$new_name/" $file
+  done
 }
 
-# Move create project out ouf git repo
-move_created_project() {
-
-  cd ..
-  mv $new_name ../$new_name
+initialize_vcpkg() {
+  extern/vcpkg/bootstrap-vcpkg.sh
+  extern/vcpkg/vcpkg install --feature-flags=manifests
 }
 
-create_output_project_folder
 set_project_name
-move_created_project
+delete_existing_git_dir
+initialize_git
+initialize_vcpkg
