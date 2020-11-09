@@ -3,7 +3,7 @@
 ## Setup
 - Checking out the git repository:
 ```
-git clone --branch with_vcpkg --recurse-submodules git@gitlab.juri-home.de:dev/easy-cmake-template.git
+git clone --recurse-submodules git@gitlab.juri-home.de:dev/easy-cmake-template.git
 ```
 - Renaming the cloned directory to the name of choice
 - Change into the directory
