@@ -21,7 +21,7 @@ initialize_git() {
 # Set given project name in CMakeLists.txt
 set_project_name() {
 
-  files=CMakeLists.txt vcpkg.json
+  files="CMakeLists.txt vcpkg.json"
   placeholder=template
 
   for file in $files; do

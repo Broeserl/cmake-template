@@ -3,3 +3,4 @@
 /cmake-build-remote-debug/
 .idea
 /vcpkg_installed/
+/build/

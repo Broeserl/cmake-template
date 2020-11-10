@@ -11,7 +11,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 # Variables used
 set(BIN ${CMAKE_PROJECT_NAME}_run)
 set(BIN_TST ${CMAKE_PROJECT_NAME}_tst)
-set(LIB lib${CMAKE_PROJECT_NAME})
+set(LIB ${CMAKE_PROJECT_NAME})
 set(include_dirs "")
 
 # adding subdirectories

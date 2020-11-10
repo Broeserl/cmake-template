@@ -18,5 +18,13 @@ git clone --recurse-submodules git@gitlab.msys-gmbh.de:dev/easy-cmake-template.g
 - After adjusting the `vcpkg.json` file you have to install & build the libs
 ```
 # Execute this within the cmake root folder
-extern/vcpkg/vcpkg install --feature-flags=manifests
+./init_vcpkg_helper.sh
+```
+
+## Important note
+If you created a project out of this template, you have to be aware of this:
+- After each `git clone` of the project you have to do this
+```
+# Execute this within the cmake root folder
+./init_vcpkg_helper.sh
 ```

@@ -6,7 +6,7 @@ get_filename_component(local_inc_dir inc ABSOLUTE)
 set(include_dirs ${include_dirs} ${local_inc_dir} PARENT_SCOPE)
 
 # Adding local inc dir to the lib
-include_directories(${local_inc_dir})
+include_directories(${local_inc_dir} ${include_dirs})
 
 # Getting files to use
 file(GLOB HEADER_FILES inc/*.h inc/*.pb.h)
