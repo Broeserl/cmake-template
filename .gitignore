@@ -1,6 +1,3 @@
-/cmake-build-release/
-/cmake-build-debug/
-/cmake-build-remote-debug/
 .idea
-/vcpkg_installed/
 /build/
+/cmake-build*
