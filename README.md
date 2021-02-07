@@ -8,3 +8,14 @@
 ./create-project.sh new_project_name
 ```
 - Now you got a standard template project with gtest integration and tests
+
+## Needed dependencies
+
+### GTest
+```
+apt install libgtest-dev
+cd /usr/src/gtest
+sudo cmake CMakeLists.txt
+sudo make
+sudo cp ./lib/libgtest*.a /usr/lib
+```
