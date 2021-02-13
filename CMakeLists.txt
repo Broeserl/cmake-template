@@ -12,10 +12,13 @@ set(BIN_TST ${CMAKE_PROJECT_NAME}_tst)
 set(LIB ${CMAKE_PROJECT_NAME})
 set(LIB_INI ini)
 set(include_dirs "")
+set(CONFIG_FILES ${CMAKE_SOURCE_DIR}/conf/logging.conf
+                  ${CMAKE_SOURCE_DIR}/conf/app.conf)
 
 # adding subdirectories
 add_subdirectory(code)
 add_subdirectory(test)
 add_subdirectory(main)
 
-link_directories(${CMAKE_PREFIX_PATH}/lib)
+install(TARGETS ${BIN} DESTINATION /usr/bin COMPONENT binaries)
+install(FILES ${CONFIG_FILES} DESTINATION /etc COMPONENT config)

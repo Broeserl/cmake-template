@@ -16,3 +16,5 @@ file(GLOB SOURCE_FILES src/*.cpp src/*.cc)
 add_library(${LIB} STATIC
         ${SOURCE_FILES}
         ${HEADER_FILES})
+
+target_link_libraries(${LIB} ${LIB_INI})
