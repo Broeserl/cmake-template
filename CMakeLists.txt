@@ -17,8 +17,12 @@ set(CONFIG_FILES ${CMAKE_SOURCE_DIR}/conf/logging.conf
 
 # adding subdirectories
 add_subdirectory(code)
-add_subdirectory(test)
 add_subdirectory(main)
+
+option(PACKAGE_TESTS "Build the tests" OFF)
+if(PACKAGE_TESTS)
+    add_subdirectory(test)
+endif()
 
 install(TARGETS ${BIN} DESTINATION /usr/bin COMPONENT binaries)
 install(FILES ${CONFIG_FILES} DESTINATION /etc COMPONENT config)
