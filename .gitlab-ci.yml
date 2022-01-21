@@ -15,7 +15,7 @@ build:
         - make
     artifacts:
         paths:
-            - test/template_tst
+            - ./test/template_tst
 test:
     stage: test
     script:
