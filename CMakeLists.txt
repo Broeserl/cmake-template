@@ -19,7 +19,7 @@ set(CONFIG_FILES ${CMAKE_SOURCE_DIR}/conf/logging.conf
 add_subdirectory(code)
 add_subdirectory(main)
 
-option(PACKAGE_TESTS "Build the tests" OFF)
+option(PACKAGE_TESTS "Build the tests" ON)
 if(PACKAGE_TESTS)
     add_subdirectory(test)
 endif()
