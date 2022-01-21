@@ -15,4 +15,5 @@ myapp:
         - make
     stage: test
     script:
+        - cd build
         - ./test/template_tst
