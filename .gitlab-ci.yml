@@ -17,5 +17,6 @@ build:
 test:
     stage: test
     script:
-        - cd build
+        - ls -lah
+        - pwd
         - ./test/template_tst
