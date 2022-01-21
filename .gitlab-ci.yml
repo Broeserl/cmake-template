@@ -15,4 +15,4 @@ myapp:
         - make
     stage: test
     script:
-        - ./template_tst
+        - ./test/template_tst
