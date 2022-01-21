@@ -13,7 +13,9 @@ build:
         - cd build
         - cmake ..
         - make
-
+    artifacts:
+        paths:
+            - test/template_tst
 test:
     stage: test
     script:
