@@ -13,3 +13,6 @@ myapp:
         - cd build
         - cmake ..
         - make
+    stage: test
+    script:
+        - ./template_tst
