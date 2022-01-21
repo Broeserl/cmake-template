@@ -5,7 +5,7 @@ before_script:
     # Install build dependencies
     - apt-get update && apt-get -y install cmake libzmq3-dev libgtest-dev libprotobuf-dev protobuf-compiler
 
-myapp:
+build:
     # Build the application
     stage: build
     script:
@@ -13,6 +13,8 @@ myapp:
         - cd build
         - cmake ..
         - make
+
+test:
     stage: test
     script:
         - cd build
