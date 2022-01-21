@@ -21,4 +21,4 @@ test:
     script:
         - ls -lah
         - pwd
-        - ./test/template_tst
+        - ./build/test/template_tst
